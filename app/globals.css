@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light dark;
+  --link: light-dark(#142fac, #a4bcff);
+  color: light-dark(#171717, #eeeee9);
+  background: light-dark(#fff, #161616);
+  font: 1.25rem/1.55 Georgia, "Times New Roman", serif;
+}
+
+body {
+  max-width: 35em;
+  margin: clamp(2.5rem, 11vh, 7rem) auto;
+  padding: 0 1.1rem;
+}
+
+header { display: flex; align-items: baseline; justify-content: space-between; }
+h1 { margin: 0; font-size: clamp(2.1rem, 9vw, 3rem); line-height: 1.1; letter-spacing: -.05em; }
+h1 span { color: var(--link); }
+header nav { font-size: .82em; word-spacing: .12em; }
+hr { border: 0; border-top: 1px solid; margin: .85em 0 1.35em; }
+p { margin: 0 0 .85em; text-wrap: balance; }
+main > nav { font-size: clamp(.875em, 5.5vw, 1em); word-spacing: .16em; }
+a { color: var(--link); text-underline-offset: .15em; }
+a:hover { text-decoration-thickness: .12em; }
+a:focus-visible { outline: 2px solid; outline-offset: 4px; }
