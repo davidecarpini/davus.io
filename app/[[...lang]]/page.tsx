@@ -22,8 +22,6 @@ export default async function Home({ params }: Route) {
         <a href="https://github.com/davidecarpini" rel="me">GitHub</a>
         {" · "}
         <a href="https://www.linkedin.com/in/davide-carpini/" rel="me">LinkedIn</a>
-        {" · "}
-        <a href="mailto:carpini.davide@gmail.com">Email</a>
       </nav>
     </main>
   );
